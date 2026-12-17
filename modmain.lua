@@ -254,8 +254,8 @@ Hook(
   'meta4/winona_catapult/lunar_shadow_combo_hit'
 )
 Hook('Wendy Hurt', 'dontstarve/characters/wendy/hurt')
-Hook('Wigfrid Hurt', 'dontstarve/characters/wigfrid/hurt')
-Hook('Wigfrid Talk', 'dontstarve/characters/wigfrid/talk_LP')
+Hook('Wigfrid Hurt', 'dontstarve_DLC001/characters/wathgrithr/hurt')
+Hook('Wigfrid Talk', 'dontstarve_DLC001/characters/wathgrithr/talk_LP')
 Hook(
   "Winona's Generator & G.E.M.erator",
   'dontstarve/common/together/battery/on_LP',
